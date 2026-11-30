@@ -117,6 +117,7 @@ export default function Footer() {
             © 2025 Belvest. Все права защищены.
           </p>
           <div className="flex items-center gap-4">
+            <Link href="/privacy/" className="footer-link-sm text-xs">Политика конфиденциальности</Link>
             <Link href="/terms" className="footer-link-sm text-xs">
               Условия использования
             </Link>
