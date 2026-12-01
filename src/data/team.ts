@@ -37,8 +37,8 @@ export const TEAM: TeamMember[] = [
     },
     en: {
       name: 'Umid Ikramov',
-      role: 'Shareholder Representative',
-      bio: 'Shareholder representative and adviser on corporate governance and audit. More than 20 years in audit and corporate governance, including four years at Big Four firms in Russia and Central Asia, leading international teams of 30+. He spent 16 years as chief auditor at an international company with multi-billion-dollar assets, advising the CEO and the board. US CPA (New Hampshire).',
+      role: 'Representative',
+      bio: 'Adviser on corporate governance and audit. More than 20 years in audit and corporate governance, including four years at Big Four firms in Russia and Central Asia, leading international teams of 30+. He spent 16 years as chief auditor at an international company with multi-billion-dollar assets, advising the CEO and the board. US CPA (New Hampshire).',
     },
   },
   {
@@ -121,8 +121,8 @@ export const TEAM: TeamMember[] = [
     },
     en: {
       name: 'Anvar Nigmatov',
-      role: 'Shareholder Representative',
-      bio: 'Shareholder representative. 19 years at international financial institutions; Wharton; ICC and CIBAFI; has managed a $500M portfolio.',
+      role: 'Representative',
+      bio: '19 years at international financial institutions; Wharton; ICC and CIBAFI; has managed a $500M portfolio.',
     },
   },
 ];

@@ -80,8 +80,8 @@ const MARKET_FACTS: { value: string; title: string; body?: string; source: strin
 const DEAL_STEPS = [
   { n: '01', title: 'Apply', body: 'Telegram, phone, partner referral.' },
   { n: '02', title: 'Review', body: 'Credit bureau and payment history, with manual approval.' },
-  { n: '03', title: 'Contract', body: 'Fixed-price sale (Murabaha) or lease (Ijara).' },
-  { n: '04', title: 'Asset', body: 'Belvest pays the supplier and owns the asset first.' },
+  { n: '03', title: 'Contract', body: 'Agree payment terms with the customer.' },
+  { n: '04', title: 'Merchant payment', body: 'Belvest typically pays the merchant on the customer’s behalf.' },
   { n: '05', title: 'Collect', body: 'Reminders by Telegram, SMS and phone.' },
 ];
 
@@ -139,8 +139,7 @@ export default function InvestorsContent() {
                 className="mt-6 max-w-xl text-base leading-relaxed sm:text-lg"
                 style={{ color: 'rgba(255,240,204,0.78)' }}
               >
-                Belvest buys the asset first, then sells or leases it to the customer on a fixed,
-                disclosed price. We work with institutional partners through profit-sharing, agency
+                Belvest primarily pays the merchant on the customer’s behalf and collects instalment payments from the customer. In some cases, Belvest buys the asset first and resells it to the customer on deferred payment. We work with institutional partners through profit-sharing, agency
                 and co-financing structures.
               </p>
 
@@ -437,7 +436,7 @@ export default function InvestorsContent() {
 
           <div className="mt-8">
             <h3 className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: '#16685B' }}>
-              Shareholders and compliance oversight
+              Compliance oversight
             </h3>
             <div className="mt-4 grid gap-4 md:grid-cols-2">
               {OVERSIGHT_TEAM.map((member) => (
