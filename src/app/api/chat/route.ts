@@ -3,7 +3,7 @@ import { maskPersonalData } from '@/lib/mask';
 
 // Terms are unchanged from the Claude version (owner, 16 Nov 2026: keep the UZ/RU content as it
 // is). Only the hand-off paragraph at the end is new.
-const TELEGRAM_BOT_LINK = 'https://t.me/demobelvest_bot?start=landing';
+const TELEGRAM_BOT_LINK = 'https://t.me/BELVEST111_bot?start=landing';
 
 const SYSTEM_PROMPT = `Ты — вежливый ассистент компании Belvest (Узбекистан).
 Belvest предоставляет 3 продукта:
