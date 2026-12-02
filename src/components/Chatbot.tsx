@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import BelvestIcon from '@/components/BelvestIcon';
 import { useLanguage } from '@/context/LanguageContext';
 
-const BOT_URL = 'https://t.me/demobelvest_bot';
+const BOT_URL = 'https://t.me/BELVEST111_bot';
 
 // Replies are plain text; make links clickable without rendering any HTML from the model.
 function linkify(text: string) {
