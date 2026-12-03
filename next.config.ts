@@ -12,6 +12,18 @@ const nextConfig: NextConfig = {
       statusCode: 301,
     }));
   },
+  // Serve the standalone static app page (public/app/index.html) at the clean /app URL.
+  // beforeFiles runs before the App Router, so /app and /app/ don't fall through to the 404.
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: '/app', destination: '/app/index.html' },
+        { source: '/app/', destination: '/app/index.html' },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
 };
 
 export default nextConfig;
