@@ -15,28 +15,17 @@ async function sendEmail(e: InvestorEnquiry): Promise<boolean> {
   const key = process.env.RESEND_API_KEY;
   const from = process.env.INVESTOR_MAIL_FROM;
   if (!key || !from) return false;
-  const to = process.env.IR_EMAIL || IR_EMAIL;
-  const rows: [string, string][] = [
-    ['Name', e.name],
-    ['Institution', e.institution],
-    ['Institution type', e.institutionType],
-    ['Indicative ticket', e.ticket],
-    ['Work email', e.email],
-    ['Message', e.message || '(none)'],
-  ];
-  const text = rows.map(([k, v]) => `${k}: ${v}`).join('\n');
-  const html = `<table cellpadding="6">${rows
-    .map(([k, v]) => `<tr><td><b>${k}</b></td><td style="white-space:pre-wrap">${esc(v)}</td></tr>`)
-    .join('')}</table>`;
+  const text = `Investor pack requested by ${e.email}`;
+  const html = `<p>Investor pack requested by <b>${esc(e.email)}</b></p>`;
   try {
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         from,
-        to: [to],
+        to: [IR_EMAIL],
         reply_to: e.email,
-        subject: `Investor enquiry: ${e.institution}`,
+        subject: `Investor pack request: ${e.email}`,
         text,
         html,
       }),
@@ -52,14 +41,9 @@ async function sendTelegram(e: InvestorEnquiry): Promise<boolean> {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chatId) return false;
-  const text = `<b>🏦 Investor enquiry (EN)</b>
+  const text = `<b>🏦 Investor pack request (EN)</b>
 
-<b>Name:</b> ${esc(e.name)}
-<b>Institution:</b> ${esc(e.institution)}
-<b>Type:</b> ${esc(e.institutionType)}
-<b>Ticket:</b> ${esc(e.ticket)}
-<b>Email:</b> ${esc(e.email)}
-<b>Message:</b> ${esc(e.message || '(none)')}`;
+<b>Email:</b> ${esc(e.email)}`;
   try {
     const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: 'POST',

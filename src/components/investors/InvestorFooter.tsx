@@ -18,8 +18,8 @@ export default function InvestorFooter() {
               <BelvestIcon className="h-7 w-auto text-[#FFF0CC]" />
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed" style={{ color: 'rgba(255,240,204,0.65)' }}>
-              Asset-backed finance in Uzbekistan, structured to Islamic standards. Contracting entity:
-              SEBZOR MOLIYA KSh, trading as Belvest.
+              Asset-backed, ethical finance in Uzbekistan. Contracting entity: SEBZOR MOLIYA KSh,
+              trading as Belvest.
             </p>
             <p className="mt-4 text-sm" style={{ color: 'rgba(255,240,204,0.5)' }}>
               Tashkent, Uzbekistan
@@ -73,9 +73,7 @@ export default function InvestorFooter() {
           style={{ borderColor: 'rgba(255,240,204,0.18)', color: 'rgba(255,240,204,0.48)' }}
         >
           <p>
-            This page is for information only and is not an offer or solicitation to invest. Figures
-            are management data and unaudited unless stated. Past results do not indicate future
-            returns. Capital is at risk.
+            For information only; not an offer to invest. Figures are unaudited. Capital is at risk.
           </p>
           <p className="mt-3">© 2026 Belvest. All rights reserved.</p>
         </div>

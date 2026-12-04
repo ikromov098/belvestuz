@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import HomeSwitch from '@/components/HomeSwitch';
 
 const DESCRIPTION =
-  'Belvest buys the asset first, then sells or leases it to the customer at a fixed, disclosed price. Partnership structures, track record and due-diligence materials for institutional investors in Uzbekistan.';
+  'Asset-backed, ethical finance in Uzbekistan: track record, partnership terms and an AI-enabled process, for institutional investors.';
 
 // The home route opens on the English investor page, so its metadata is the investor page's.
 export const metadata: Metadata = {
