@@ -11,7 +11,7 @@ const LANG_VALUES: SiteLang[] = ['en', 'uz', 'ru'];
 
 function BelvестLogo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5 select-none">
+    <Link href="/investor/" className="flex items-center gap-2.5 select-none">
       <span
         style={{
           fontWeight: 800,

@@ -1,0 +1,181 @@
+export const en = {
+  nav: ["Platform", "For lenders", "Security", "Company"],
+  demo: "Request a demo",
+  learn: "Explore the platform",
+  lenders: "For lenders",
+  investors: "For investors",
+  home: "Home",
+  language: "Language",
+  theme: "Change color theme",
+  menu: "Open navigation",
+  close: "Close navigation",
+  eyebrow: "BUILT FOR CENTRAL ASIA. READY FOR WHAT’S NEXT.",
+  headline: ["The AI operating layer for", "halal and installment lending."],
+  subhead:
+    "From the first application to the final payment. Belvest Tech brings your lending operations together — with AI that does the work, and you in control.",
+  heroNote: "Your operations, automated. Your credit decisions, always yours.",
+  system: "THE BELVEST TECH OPERATING LAYER",
+  live: "Connected by design",
+  flow: ["Capture", "Verify", "Decide", "Service & collect"],
+  flowSub: [
+    "Every channel. One inbox.",
+    "Identity. Documents. Data.",
+    "Your model. Your committee.",
+    "Payments. Reminders. Follow-up.",
+  ],
+  flowTags: [
+    "AI-assisted intake",
+    "AI document processing",
+    "Lender-controlled",
+    "AI-powered operations",
+  ],
+  integrationsEyebrow: "LOCAL INFRASTRUCTURE. ONE CONNECTED PLATFORM.",
+  problemTag: "LESS FRICTION. MORE POSSIBILITY.",
+  problemTitle: "Lending has evolved.\nYour operations should, too.",
+  problemBody:
+    "Telegram chats. Disconnected spreadsheets. Manual document checks. Endless collection calls. Your team deserves a better way to work.",
+  problemPoints: [
+    "Turn scattered applications into structured files",
+    "Keep servicing moving without adding headcount",
+    "Scale operations, not operational complexity",
+  ],
+  platformTag: "ONE PLATFORM. THE ENTIRE LIFECYCLE.",
+  platformTitle: "Every step, connected.",
+  platformBody:
+    "Five purpose-built modules. One operating layer. License the capabilities your lending business needs.",
+  modules: [
+    {
+      name: "Origination",
+      title: "A better first interaction.",
+      text: "Bring Telegram, Instagram, web and SMS applications into one inbox. AI guides intake, MyID prefills identity, and OCR checks documents for completeness.",
+      tags: ["Omnichannel intake", "MyID", "Document OCR"],
+    },
+    {
+      name: "Decision Support",
+      title: "Prepared by AI. Decided by you.",
+      text: "Structured application files, KATM reports and a complete audit trail feed your own scoring methodology. Your credit committee makes the decision.",
+      tags: ["KATM reports", "Your scoring model", "Audit trail"],
+    },
+    {
+      name: "Servicing",
+      title: "From approval to final payment.",
+      text: "Manage installment schedules, card autopay and payment matching. Give customers a simple self-service experience through a Telegram bot.",
+      tags: ["Installment schedules", "Card autopay", "Telegram self-service"],
+    },
+    {
+      name: "Collections",
+      title: "The right follow-up. At the right time.",
+      text: "AI voice reminders in Uzbek and Russian, SMS sequences, prioritized collector worklists and promise-to-pay tracking keep follow-up coordinated.",
+      tags: ["Uzbek & Russian voice", "SMS sequences", "Promise-to-pay"],
+    },
+    {
+      name: "Connect",
+      title: "Works with the systems you use.",
+      text: "An API-first integration layer connects 1C accounting, Bitrix24 CRM, local payment providers and the credit bureau to your operating stack.",
+      tags: ["1C & Bitrix24", "Uzcard & Humo", "API-first"],
+    },
+  ],
+  financeTag: "ISLAMIC FINANCE, NATIVE BY DESIGN",
+  financeTitle: "Built around your contracts.\nNot adapted from interest.",
+  financeBody:
+    "Murabaha contract logic, markup-based installment schedules and Sharia-compliant document templates — designed into the platform from day one.",
+  financePoints: [
+    "Markup-based schedules, with no interest",
+    "Murabaha-specific contract workflows",
+    "Consistent, traceable documentation",
+  ],
+  controlTag: "AUTOMATE THE WORK. KEEP THE AUTHORITY.",
+  controlTitle: "AI handles operations.\nYou own the credit decision.",
+  controlBody:
+    "Belvest Tech prepares, verifies and organizes. Underwriting stays with your own scoring methodology and credit committee. Lower operational cost without handing over portfolio risk.",
+  controlPoints: ["Your scoring methodology", "Your credit committee", "Your approval authority"],
+  securityTag: "SOLID FOUNDATIONS",
+  securityTitle: "Local infrastructure.\nInstitutional-grade design.",
+  securityBody:
+    "Designed for the realities of lending in Uzbekistan, with an API-first Go and PostgreSQL core and personal-data localization at its foundation.",
+  securityItems: [
+    {
+      title: "Hosted in Uzbekistan",
+      text: "Data residency aligned with Uzbekistan’s personal-data localization requirements.",
+    },
+    {
+      title: "Role-based access",
+      text: "Access is scoped to responsibilities across operations, servicing and management.",
+    },
+    {
+      title: "A traceable lifecycle",
+      text: "Audit logs preserve the history of application, decision and servicing actions.",
+    },
+    {
+      title: "Encryption by design",
+      text: "Encryption at rest and in transit protects data across the platform.",
+    },
+  ],
+  caseTag: "BUILT WITH LENDERS, NOT IN ISOLATION",
+  caseTitle: "Our first client.\nOur closest design partner.",
+  caseBody:
+    "Belvest (Sebzor Moliya LLC), a halal lender with approximately $5M in assets under management, uses Belvest Tech as its operating stack. Real workflows shape the platform.",
+  caseBadge: "FIRST CLIENT & DESIGN PARTNER",
+  aum: "Approximate assets under management",
+  pilot: "PILOT TARGETS — NOT ACHIEVED RESULTS",
+  pilotMetrics: [
+    { value: "Less", label: "manual intake work" },
+    { value: "Faster", label: "application preparation" },
+    { value: "More", label: "consistent payment follow-up" },
+  ],
+  caseDisclaimer:
+    "Pilot targets are directional objectives, not measured results or performance guarantees.",
+  aboutTag: "BUILT IN UZBEKISTAN. BUILT TO GO FURTHER.",
+  aboutTitle: "Belvest Tech",
+  aboutBody:
+    "An Uzbek technology company building fintech infrastructure for Central Asia. We develop and license software that helps lenders operate more efficiently.",
+  aboutSecond:
+    "Our team brings together a CTO, engineering, product and customer success. We build alongside our first design partner, with plans to expand to Kazakhstan, Kyrgyzstan and Tajikistan.",
+  team: ["Technology leadership", "Engineering", "Product", "Customer success"],
+  regionTitle: "Rooted locally. Thinking regionally.",
+  countries: ["Uzbekistan", "Kazakhstan", "Kyrgyzstan", "Tajikistan"],
+  current: "Home market",
+  planned: "Planned expansion",
+  ctaTitle: "Your next chapter in lending\nstarts with better operations.",
+  ctaBody: "Let’s explore what Belvest Tech can do for your team.",
+  contactTag: "LET’S BUILD YOUR OPERATING ADVANTAGE",
+  contactTitle: "See Belvest Tech in action.",
+  contactBody:
+    "Tell us a little about your lending business and the workflows you want to improve.",
+  fields: ["Full name", "Company", "Role", "Portfolio size", "Message"],
+  placeholders: [
+    "Your name",
+    "Company name",
+    "Your role",
+    "Select a range",
+    "What would you like to improve?",
+  ],
+  portfolioOptions: ["Under $1M", "$1M–$5M", "$5M–$20M", "Over $20M", "Prefer not to say"],
+  submit: "Request a demo",
+  formNote: "This demo form is a preview. Requests are not sent yet.",
+  formSuccess: "Your details are ready. This preview does not send demo requests.",
+  formReset: "Edit your details",
+  contactPoints: [
+    "A walkthrough of your lending lifecycle",
+    "A discussion of your existing integrations",
+    "A platform fit assessment for your team",
+  ],
+  footerLine: "The operating layer for a new era of lending.",
+  company: "Belvest Tech LLC",
+  location: "Tashkent, Uzbekistan",
+  copyright: "© 2026 Belvest Tech LLC. All rights reserved.",
+  legal:
+    "Belvest Tech is a software company. We do not lend, hold client funds or make credit decisions.",
+  software: "SOFTWARE, NOT A FINANCIAL INSTITUTION",
+  seo: {
+    home: "Belvest Tech — AI lending operations",
+    platform: "The Belvest Tech platform — Origination to collections",
+    lenders: "For lenders — Belvest Tech",
+    security: "Architecture & security — Belvest Tech",
+    about: "About Belvest Tech — Fintech software from Uzbekistan",
+    contact: "Request a Belvest Tech demo",
+    description:
+      "Belvest Tech is an AI-native software platform for murabaha and installment lending operations in Central Asia. Lenders stay in control of credit decisions.",
+  },
+};
+export type Copy = typeof en;

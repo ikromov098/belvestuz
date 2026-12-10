@@ -22,6 +22,10 @@ type LanguageContextValue = {
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
 
+// The former investor home route (/investor): the English investor page, or the borrower home in RU/UZ.
+export const HOME = '/investor/';
+export const isHomePath = (pathname: string | null) => pathname === '/investor' || pathname === HOME;
+
 export const isInvestorPath = (pathname: string | null) =>
   pathname === '/en/investors' || pathname === '/en/investors/';
 
@@ -29,9 +33,9 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
   const [lang, setLangState] = useState<Lang>('ru');
-  // English is the default only on the home route and the investor page, so borrowers who open
+  // English is the default only on the investor home route (/investor) and the investor page, so borrowers who open
   // /apply, /catalog and the other Russian/Uzbek pages directly still land in Russian.
-  const [isEnglish, setIsEnglish] = useState(pathname === '/' || isInvestorPath(pathname));
+  const [isEnglish, setIsEnglish] = useState(isHomePath(pathname) || isInvestorPath(pathname));
 
   const setLang = (l: Lang) => {
     setLangState(l);
@@ -41,10 +45,10 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const switchLang = (next: SiteLang) => {
     if (next === 'en') {
       setIsEnglish(true);
-      if (pathname !== '/' && !isInvestorPath(pathname)) router.push('/');
+      if (!isHomePath(pathname) && !isInvestorPath(pathname)) router.push(HOME);
     } else {
       setLang(next);
-      if (isInvestorPath(pathname)) router.push('/');
+      if (isInvestorPath(pathname)) router.push(HOME);
     }
   };
 

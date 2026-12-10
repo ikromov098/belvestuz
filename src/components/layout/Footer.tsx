@@ -27,7 +27,7 @@ const COLUMNS = [
     links: [
       { label: 'Личный кабинет', href: '/portal'  },
       { label: 'Подать заявку',  href: '/apply'   },
-      { label: 'Калькулятор',    href: '/'        },
+      { label: 'Калькулятор',    href: '/investor/'        },
       { label: 'FAQ',            href: '/faq'     },
     ],
   },
