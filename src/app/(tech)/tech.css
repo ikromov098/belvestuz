@@ -1228,3 +1228,8 @@
     font-size: 22px;
   }
 }
+@media (max-width: 760px) {
+  .header-signin {
+    display: none;
+  }
+}

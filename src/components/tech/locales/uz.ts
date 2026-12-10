@@ -5,6 +5,7 @@ export const uz: Copy = {
   learn: "Platformani o‘rganish",
   lenders: "Kreditorlar uchun",
   investors: "Investorlar uchun",
+  signIn: "Kirish",
   home: "Bosh sahifa",
   language: "Til",
   theme: "Rang mavzusini o‘zgartirish",

@@ -9,6 +9,7 @@ import { useLocale, type Locale } from './locale';
 
 const destinations = ['/tech/platform/', '/tech/for-lenders/', '/tech/security/', '/tech/about/'] as const;
 export const INVESTOR_PATH = '/investor/';
+export const PORTAL_URL = 'https://app.belvest.uz/portal/';
 
 const samePath = (a: string | null, b: string) => (a ?? '').replace(/\/$/, '') === b.replace(/\/$/, '');
 
@@ -83,6 +84,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </nav>
           <div className="header-actions">
             <LanguageSelect />
+            <a href={PORTAL_URL} className="nav-link header-signin">
+              {t.signIn}
+            </a>
             <Button variant="ghost" aria-label={t.theme} title={t.theme} onClick={() => setDark((d) => !d)}>
               {dark ? <Sun /> : <Moon />}
             </Button>
@@ -105,6 +109,9 @@ export function SiteShell({ children }: { children: ReactNode }) {
           <nav className="mobile-nav" aria-label={t.menu}>
             {navLinks}
             {investorLink}
+            <a href={PORTAL_URL} className="nav-link">
+              {t.signIn}
+            </a>
             <ButtonLink href="/tech/contact/" variant="cta">
               {t.demo}
               <ArrowUpRight />

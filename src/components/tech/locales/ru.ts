@@ -5,6 +5,7 @@ export const ru: Copy = {
   learn: "Изучить платформу",
   lenders: "Для кредиторов",
   investors: "Инвесторам",
+  signIn: "Войти",
   home: "Главная",
   language: "Язык",
   theme: "Изменить цветовую тему",

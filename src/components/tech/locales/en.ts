@@ -4,6 +4,7 @@ export const en = {
   learn: "Explore the platform",
   lenders: "For lenders",
   investors: "For investors",
+  signIn: "Sign in",
   home: "Home",
   language: "Language",
   theme: "Change color theme",
